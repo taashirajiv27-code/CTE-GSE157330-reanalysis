@@ -46,7 +46,7 @@ ax.set_xlim(-7, 7)
 ax.set_xlabel("log2 fold change (late CTE vs controls)"); ax.set_ylabel("−log10 adjusted p-value")
 ax.set_title("Late CTE vs RHI controls, adjusted for age, RIN and batch", loc="left")
 ax.legend(frameon=False, fontsize=8, loc="upper left"); ax.grid(color="#f0f0f0", zorder=0)
-fig.tight_layout(); fig.savefig(f"{OUT}/fig2_volcano_CTES_vs_RHIN_covariates.png"); plt.close(fig)
+fig.tight_layout(); fig.savefig(f"{OUT}/fig3_volcano_CTES_vs_RHIN_covariates.png"); plt.close(fig)
 
 # Fig 3: effect of adjustment
 mc = pd.read_csv(f"{U}/results_deseq2/model_comparison.csv")
@@ -64,7 +64,7 @@ for i, (k, name) in enumerate(comps):
 ax.set_xticks(range(2)); ax.set_xticklabels([n for _, n in comps]); ax.tick_params(axis="x", pad=4)
 ax.set_ylabel("Genes with padj < 0.05"); ax.set_ylim(0, 2350); ax.grid(axis="y", color="#eeeeee", zorder=0)
 ax.set_title("Adjusting for age halved the late-CTE gene list", loc="left")
-ax.legend(frameon=False, fontsize=8, loc="upper right"); fig.tight_layout(); fig.savefig(f"{OUT}/fig3_effect_of_adjustment.png"); plt.close(fig)
+ax.legend(frameon=False, fontsize=8, loc="upper right"); fig.tight_layout(); fig.savefig(f"{OUT}/fig2_effect_of_adjustment.png"); plt.close(fig)
 
 # Fig 4: top Reactome pathways up and down
 E = f"{U}/upload_these"
@@ -81,7 +81,7 @@ for ax, t, c, title in [(axes[0], dn_t, BLUE, "Down in late CTE (777 genes)"), (
     ax.axvline(-np.log10(0.05), color=INK2, lw=0.8, ls="--"); ax.set_xlabel("−log10 adjusted p-value")
     ax.set_title(title, loc="left"); ax.grid(axis="x", color="#eeeeee", zorder=0)
 fig.text(0.01, 0.01, "Reactome Pathways 2024 via Enrichr; background = genes tested. Purple = cell-cycle terms. Dashed line = adj p 0.05.", fontsize=8, color=INK2)
-fig.subplots_adjust(left=0.24, right=0.98, bottom=0.16, top=0.92); fig.savefig(f"{OUT}/fig4_top_reactome_pathways.png"); plt.close(fig)
+fig.subplots_adjust(left=0.24, right=0.98, bottom=0.16, top=0.92); fig.savefig(f"{OUT}/fig5_top_reactome_pathways.png"); plt.close(fig)
 
 # Fig 5: five original genes, before vs after adjustment
 c0 = pd.read_csv(f"{U}/results_deseq2/DESeq2_CTES_vs_RHIN_full_condition_only.csv", index_col=0)
@@ -99,5 +99,5 @@ ax.scatter([], [], s=60, color="white", edgecolor=INK2, lw=1.8, label="Hollow = 
 ax.axhline(0, color="#999999", lw=0.8); ax.set_xticks(range(5)); ax.set_xticklabels(genes)
 ax.set_ylabel("log2 fold change (late CTE vs controls)"); ax.grid(axis="y", color="#eeeeee", zorder=0)
 ax.set_title("Only GFAP stays (just) significant after adjustment", loc="left")
-ax.legend(frameon=False, fontsize=8, loc="lower left"); fig.tight_layout(); fig.savefig(f"{OUT}/fig5_original_five_genes.png"); plt.close(fig)
+ax.legend(frameon=False, fontsize=8, loc="lower left"); fig.tight_layout(); fig.savefig(f"{OUT}/fig4_original_five_genes.png"); plt.close(fig)
 print("done")
