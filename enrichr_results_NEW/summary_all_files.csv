@@ -1,0 +1,9 @@
+file,total_terms,significant_adj_p_lt_0.05,cell_cycle_terms,proliferation_or_senescence_terms,best_adj_p,top_cell_cycle_term
+GO_Biological_Process_2026_table_CTES_STRICT_UP_with_covariates.txt,1461,4,0,0,0.0211645209765811,
+GO_Biological_Process_2026_table_CTES_strict_down_with_covariates.txt,1824,17,0,0,2.3098880984149304e-20,
+KEGG_2026_table_CTES_STRICT_UP_with_covariates.txt,191,0,0,0,0.05073341774151,
+KEGG_2026_table_CTES_strict_down_with_covariates.txt,236,3,0,0,2.0696931159338761e-13,
+Reactome_Pathways_2024_table_CTES_STRICT_UP_with_covariates.txt,799,44,4,0,5.9008904561461604e-08,Cell Cycle
+Reactome_Pathways_2024_table_CTES_strict_down_with_covariates.txt,1126,44,0,0,2.139770283099476e-21,
+WikiPathways_2024_Human_table_CTES_STRICT_UP_with_covariates.txt,311,0,0,0,0.3934882007237367,
+WikiPathways_2024_Human_table_CTES_strict_down_with_covariates.txt,345,3,0,0,1.3112269052741014e-21,

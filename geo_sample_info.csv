@@ -1,0 +1,77 @@
+geo_accession,sample_title,tissue,disease state,age at death,rin,seq_batch,characteristics_7,total years of play
+GSM4761546,CTEM_0003,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - mild,25,7.3,B1,2.72621437201757,18
+GSM4761547,CTEM_0004,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - mild,82,8.3,B1,12,
+GSM4761548,CTEM_0005,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - mild,64,4,B1,4.12959024849416,9
+GSM4761549,CTEM_0025,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - mild,66,5.1,B2,3.18445236045124,6
+GSM4761550,CTEM_0026,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - mild,71,5.1,B2,2.9044376680317,10
+GSM4761551,CTEM_0029,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - mild,34,8.5,B2,2.18152562794829,7
+GSM4761552,CTEM_0031,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - mild,56,8.4,B2,4.01587752050999,8
+GSM4761553,CTEM_0050,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - mild,66,6.7,B3,4,
+GSM4761554,CTEM_0051,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - mild,27,7,B3,1.90600677545539,1
+GSM4761555,CTEM_0054,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - mild,51,7.4,B3,3.46572272632863,3
+GSM4761556,CTEM_0074,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - mild,56,5.3,B4,2.5528850938882,10
+GSM4761557,CTEM_0077,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - mild,60,6.2,B4,15,
+GSM4761558,CTEM_0078,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - mild,29,8.4,B4,2.87338531923647,15
+GSM4761559,CTES_0006,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,77,7.2,B1,4.24100625950751,14
+GSM4761560,CTES_0007,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,46,5.3,B1,4.15122597557283,20
+GSM4761561,CTES_0008,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,76,6.6,B1,20,
+GSM4761562,CTES_0009,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,83,6.5,B1,5.35393227410559,12
+GSM4761563,CTES_0010,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,60,7,B1,5.04975836738811,22
+GSM4761564,CTES_0011,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,66,8.5,B1,4.61965142296745,19
+GSM4761565,CTES_0012,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,82,7.5,B1,4.70290883073869,14
+GSM4761566,CTES_0013,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,82,6.6,B1,4.77133479046288,11
+GSM4761567,CTES_0014,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,76,4.6,B1,5.65105118764268,20
+GSM4761568,CTES_0015,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,91,7.6,B1,4.25134652896589,7
+GSM4761569,CTES_0016,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,61,5.2,B1,5.71199520880405,12
+GSM4761570,CTES_0017,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,80,5.3,B1,5.26124668460055,25
+GSM4761571,CTES_0018,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,80,7.1,B1,4.52247985936716,10
+GSM4761572,CTES_0022,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,71,5.5,B1,3.32099511289655,18
+GSM4761573,CTES_0023,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,65,6.6,B1,4.40176212882974,25
+GSM4761574,CTES_0024,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,93,6.9,B1,2.98559088304003,4
+GSM4761575,CTES_0030,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,76,4.4,B2,4.22291766890013,15
+GSM4761576,CTES_0032,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,73,6.1,B2,4.23436114120724,12
+GSM4761577,CTES_0033,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,82,6.3,B2,4.2725225930339,10
+GSM4761578,CTES_0034,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,84,7,B2,4.56946686499856,20
+GSM4761579,CTES_0035,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,76,5.4,B2,3.54233659167818,14
+GSM4761580,CTES_0036,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,79,6.7,B2,5.30365118678304,15
+GSM4761581,CTES_0037,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,87,4.5,B2,4.4649073823944,11
+GSM4761582,CTES_0038,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,75,4.6,B2,18,
+GSM4761583,CTES_0039,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,87,5.7,B2,5.14821945101585,8
+GSM4761584,CTES_0040,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,75,8.1,B2,4.30763997311589,17
+GSM4761585,CTES_0041,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,69,6.4,B2,5.46117900132395,12
+GSM4761586,CTES_0042,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,72,5.5,B2,4.95461742280729,15
+GSM4761587,CTES_0046,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,71,6.1,B2,3.96356550030182,22
+GSM4761588,CTES_0047,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,64,4.4,B2,5.27899157285598,11
+GSM4761589,CTES_0048,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,76,6.7,B2,4.29950395862119,12
+GSM4761590,CTES_0055,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,70,4.7,B3,3.24440618971566,15
+GSM4761591,CTES_0056,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,70,8.3,B3,4.10065684804467,25
+GSM4761592,CTES_0057,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,58,7,B3,3.3926039201354,19
+GSM4761593,CTES_0058,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,78,5.8,B3,2.74007013369116,8
+GSM4761594,CTES_0059,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,68,4.8,B3,4.45292706901411,19
+GSM4761595,CTES_0060,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,65,4.8,B3,4.75774807237986,7
+GSM4761596,CTES_0061,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,84,4.4,B3,4.25772200239435,20
+GSM4761597,CTES_0062,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,70,8.3,B3,4.6393236365107,16
+GSM4761598,CTES_0063,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,83,5.2,B3,4.56611376517011,11
+GSM4761599,CTES_0064,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,79,6.8,B3,4.94707938027651,33
+GSM4761600,CTES_0065,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,64,5.8,B3,5.63839327325944,17
+GSM4761601,CTES_0066,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,69,7.3,B3,5.42517942464629,14
+GSM4761602,CTES_0067,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,78,8.1,B3,4.6340917754046,19
+GSM4761603,CTES_0068,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,69,6.3,B3,5.74356462825606,9
+GSM4761604,CTES_0071,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,84,7.3,B3,4.18503042588453,10
+GSM4761605,CTES_0072,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,77,5.3,B3,5.07871527401376,19
+GSM4761606,CTES_0073,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,84,5.9,B3,3.13391325795373,8
+GSM4761607,CTES_0079,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,70,6.8,B4,3.60335443759297,47
+GSM4761608,CTES_0080,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,87,8.5,B4,3.9356794075893,19
+GSM4761609,CTES_0081,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,69,7.2,B4,5.23910337319065,23
+GSM4761610,CTES_0082,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,65,7.8,B4,2.70015586499445,17
+GSM4761611,CTES_0083,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - severe,83,4.3,B4,4.83451059467766,12
+GSM4761612,RHIN_0000,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - repetitive head injury,70,7.3,B1,2.86440783262054,14
+GSM4761613,RHIN_0001,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - repetitive head injury,18,7.5,B1,2.10132126029047,9
+GSM4761614,RHIN_0002,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - repetitive head injury,51,4.4,B1,2.49977888211196,
+GSM4761615,RHIN_0027,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - repetitive head injury,42,6.8,B2,2.68093500860968,12
+GSM4761616,RHIN_0028,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - repetitive head injury,54,7.9,B2,2.36195182424113,6
+GSM4761617,RHIN_0049,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - repetitive head injury,55,4.7,B3,2.96206776987705,11
+GSM4761618,RHIN_0052,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - repetitive head injury,72,6.8,B3,2.61728867768522,42
+GSM4761619,RHIN_0053,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - repetitive head injury,21,8.4,B3,2.33745244866925,5
+GSM4761620,RHIN_0075,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - repetitive head injury,86,5.3,B4,,
+GSM4761621,RHIN_0076,prefrontal cortex (BA9),Chronic Traumatic Encelopathy - repetitive head injury,22,8,B4,2.15425926763768,10

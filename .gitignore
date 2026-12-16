@@ -1,0 +1,7 @@
+# Large inputs: download from GEO instead (see README)
+GSE157330_all_htseq_counts_InterNERev.csv*
+GSE157330_series_matrix.txt*
+counts_matrix.csv
+metadata_template.csv
+__pycache__/
+.ipynb_checkpoints/

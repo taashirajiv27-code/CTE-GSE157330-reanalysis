@@ -1,0 +1,5 @@
+comparison,model,sig_condition_only,sig_this_model,sig_in_both,log2FC_correlation
+CTES vs RHIN,with_covariates,1973,998,141,0.4221226626253712
+CTEM vs RHIN,with_covariates,1,19,1,0.9227755240614367
+CTES vs RHIN,with_surrogates,1973,7760,1622,0.8165894580485887
+CTEM vs RHIN,with_surrogates,1,3872,1,0.8716466550428565
