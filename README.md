@@ -15,6 +15,7 @@ Author: Taashi Rajiv
 | 3. Covariate table | `make_metadata.py` | `metadata.csv` (age, RIN, batch), `metadata_group_summary.csv` |
 | 4. Differential expression (PyDESeq2) | `cte_deseq2_pipeline_v2.py` | `results_deseq2/` |
 | 5. Filter Enrichr exports | `filter_enrichr.py` | `enrichr_results_NEW/*_significant.csv`, `*_cellcycle.csv`, `summary_all_files.csv` |
+| 6. Figures | `python make_figures.py <input folder> figures` | `figures/fig1`–`fig5` |
 
 Enrichr (web) was run on the CTES strict up and strict down gene lists from the `with_covariates` model, using `results_deseq2/background_CTES_with_covariates.txt` as the background. The libraries were GO Biological Process 2026, KEGG 2026, Reactome Pathways 2024 and WikiPathways 2024 Human.
 
