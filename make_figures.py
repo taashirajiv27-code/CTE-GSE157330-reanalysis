@@ -21,10 +21,9 @@ for ax, col, lab in [(axes[0], "age_at_death", "Age at death (years)"), (axes[1]
         ax.hlines(np.mean(v), i - 0.28, i + 0.28, color=INK, lw=2, zorder=4)
     ax.set_xticks(range(3)); ax.set_xticklabels([f"{n}\nn={sum(meta.group==g)}" for g, n, _ in GROUPS])
     ax.set_ylabel(lab); ax.grid(axis="y", color="#eeeeee", zorder=0)
-axes[0].set_title("Late CTE donors were ~25 years older", loc="left")
-axes[1].set_title("RNA quality was similar across groups", loc="left")
-fig.text(0.01, 0.01, "Black line = group mean. Source: GEO GSE157330 sample characteristics.", fontsize=8, color=INK2)
-fig.tight_layout(rect=(0, 0.04, 1, 1)); fig.savefig(f"{OUT}/fig1_age_rin_by_group.png"); plt.close(fig)
+axes[0].set_title("A", loc="left", fontsize=13)
+axes[1].set_title("B", loc="left", fontsize=13)
+fig.tight_layout(); fig.savefig(f"{OUT}/fig1_age_rin_by_group.png"); plt.close(fig)
 
 # Fig 2: volcano, CTES vs RHIN, covariates
 r = pd.read_csv(f"{U}/results_deseq2/DESeq2_CTES_vs_RHIN_full_with_covariates.csv", index_col=0).dropna(subset=["padj"])
@@ -44,7 +43,6 @@ for g in lab:
         ax.annotate(g, (x, y), xytext=off, textcoords="offset points", fontsize=8, color=INK)
 ax.set_xlim(-7, 7)
 ax.set_xlabel("log2 fold change (late CTE vs controls)"); ax.set_ylabel("−log10 adjusted p-value")
-ax.set_title("Late CTE vs RHI controls, adjusted for age, RIN and batch", loc="left")
 ax.legend(frameon=False, fontsize=8, loc="upper left"); ax.grid(color="#f0f0f0", zorder=0)
 fig.tight_layout(); fig.savefig(f"{OUT}/fig3_volcano_CTES_vs_RHIN_covariates.png"); plt.close(fig)
 
@@ -63,7 +61,6 @@ for i, (k, name) in enumerate(comps):
     ax.text(i, max(a, b) + 140, f"{both} {'gene' if both == 1 else 'genes'} significant in both", ha="center", fontsize=8, color=INK2)
 ax.set_xticks(range(2)); ax.set_xticklabels([n for _, n in comps]); ax.tick_params(axis="x", pad=4)
 ax.set_ylabel("Genes with padj < 0.05"); ax.set_ylim(0, 2350); ax.grid(axis="y", color="#eeeeee", zorder=0)
-ax.set_title("Adjusting for age halved the late-CTE gene list", loc="left")
 ax.legend(frameon=False, fontsize=8, loc="upper right"); fig.tight_layout(); fig.savefig(f"{OUT}/fig2_effect_of_adjustment.png"); plt.close(fig)
 
 # Fig 4: top Reactome pathways up and down
@@ -73,15 +70,14 @@ up_t = pd.read_csv(f"{E}/Reactome_Pathways_2024_table_CTES_STRICT_UP_with_covari
 cc = pd.read_csv(f"{E}/Reactome_Pathways_2024_table_CTES_STRICT_UP_with_covariates_cellcycle.csv")
 import textwrap
 fig, axes = plt.subplots(1, 2, figsize=(12, 5.2), gridspec_kw={"wspace": 0.9})
-for ax, t, c, title in [(axes[0], dn_t, BLUE, "Down in late CTE (777 genes)"), (axes[1], pd.concat([up_t, cc[~cc.Term.isin(up_t.Term)]]), ORANGE, "Up in late CTE (221 genes)")]:
+for ax, t, c, title in [(axes[0], dn_t, BLUE, "A  Down in late CTE (777 genes)"), (axes[1], pd.concat([up_t, cc[~cc.Term.isin(up_t.Term)]]), ORANGE, "B  Up in late CTE (221 genes)")]:
     t = t.iloc[::-1]; v = -np.log10(t["Adjusted P-value"])
     cols = [("#9887ef" if term in set(cc.Term) else c) for term in t.Term]
     ax.barh(range(len(t)), v, color=cols, height=0.7, zorder=3)
     ax.set_yticks(range(len(t))); ax.set_yticklabels([textwrap.fill(f"{a} ({o})", 38) for a, o in zip(t.Term, t.Overlap)], fontsize=8)
     ax.axvline(-np.log10(0.05), color=INK2, lw=0.8, ls="--"); ax.set_xlabel("−log10 adjusted p-value")
     ax.set_title(title, loc="left"); ax.grid(axis="x", color="#eeeeee", zorder=0)
-fig.text(0.01, 0.01, "Reactome Pathways 2024 via Enrichr; background = genes tested. Purple = cell-cycle terms. Dashed line = adj p 0.05.", fontsize=8, color=INK2)
-fig.subplots_adjust(left=0.24, right=0.98, bottom=0.16, top=0.92); fig.savefig(f"{OUT}/fig5_top_reactome_pathways.png"); plt.close(fig)
+fig.subplots_adjust(left=0.24, right=0.98, bottom=0.12, top=0.92); fig.savefig(f"{OUT}/fig5_top_reactome_pathways.png"); plt.close(fig)
 
 # Fig 5: five original genes, before vs after adjustment
 c0 = pd.read_csv(f"{U}/results_deseq2/DESeq2_CTES_vs_RHIN_full_condition_only.csv", index_col=0)
@@ -98,6 +94,5 @@ for i, g in enumerate(genes):
 ax.scatter([], [], s=60, color="white", edgecolor=INK2, lw=1.8, label="Hollow = not significant")
 ax.axhline(0, color="#999999", lw=0.8); ax.set_xticks(range(5)); ax.set_xticklabels(genes)
 ax.set_ylabel("log2 fold change (late CTE vs controls)"); ax.grid(axis="y", color="#eeeeee", zorder=0)
-ax.set_title("Only GFAP stays (just) significant after adjustment", loc="left")
 ax.legend(frameon=False, fontsize=8, loc="lower left"); fig.tight_layout(); fig.savefig(f"{OUT}/fig4_original_five_genes.png"); plt.close(fig)
 print("done")

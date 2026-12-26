@@ -1,0 +1,24 @@
+{
+  "source": "Labadorf et al. 2023, OSF osf.io/guepa, downloadable/all_DE_AT8_totyrs_ARS_merged.csv, columns CTES_RHIN_ARS_Status__CTES__* and CTEM_RHIN_ARS_Status__CTEM__* (model: age at death + RIN + sequencing batch + status)",
+  "retrieved": "2026-12-27",
+  "late_CTE": {
+    "our_significant_padj_lt_0.05": 998,
+    "matched_by_gene_symbol": 956,
+    "unmatched_symbol_differences": 42,
+    "significant_in_original_FDR_lt_0.1": 946,
+    "significant_in_original_FDR_lt_0.05": 686,
+    "same_direction": 951,
+    "pearson_r_log2FC_matched": 0.980,
+    "original_significant_FDR_lt_0.1": 1852,
+    "original_significant_FDR_lt_0.05": 790,
+    "original_FDR_lt_0.1_small_RNA_genes": 87,
+    "original_FDR_lt_0.05_also_in_ours": 686
+  },
+  "early_CTE": {
+    "our_significant_padj_lt_0.05": 19,
+    "significant_in_original_FDR_lt_0.1": 19,
+    "same_direction": 19,
+    "original_significant_FDR_lt_0.1": 85
+  },
+  "example_genes_late_CTE": {"GFAP": {"ours": [1.36, 0.048], "original": [1.36, 0.063]}, "AC117453.1": {"ours": [-1.93, 0.0085], "original": [-1.93, 0.011]}, "SYT10": {"ours": [-1.75], "original": [-1.75, 0.0010]}, "SCN9A": {"ours": [-1.36], "original": [-1.36, 0.0010]}}
+}

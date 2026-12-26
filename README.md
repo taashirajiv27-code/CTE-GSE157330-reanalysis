@@ -43,3 +43,15 @@ See `results_deseq2/model_comparison.csv` for how adjustment changes the results
 3. Install dependencies with `pip install -r requirements.txt`, then run the scripts in the order above.
 
 The raw counts and `counts_matrix.csv` are left out because of their size; both can be rebuilt from GEO.
+
+## Robustness checks and comparison with the original study
+
+| Script / file | What it does |
+|---|---|
+| `robustness/scores.py` | Ribosomal, oxidative-phosphorylation and cell-type marker scores; models vs group, age, RIN, batch |
+| `robustness/power.py` | 25 random subsamples of 13 late-CTE donors vs the 10 controls (seed 2026) |
+| `robustness/make_robustness_figures.py` | Figure 6 and Figure S1 (PCA) |
+| `robustness/labadorf_comparison.json` | Gene-level agreement with the original authors' results (OSF osf.io/guepa) |
+| `robustness/score_effects_ci.csv`, `sample_scores.csv`, `power_subsample_results.csv` | Outputs |
+
+Agreement with the original study (late CTE vs controls): 946 of the 998 genes significant in the original at FDR < 0.1, 951 of 956 matched genes in the same direction, log2 fold-change correlation r = 0.98.
